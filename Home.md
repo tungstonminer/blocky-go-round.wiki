@@ -1,5 +1,3 @@
-![blend](images/blend.png)
-
 Enjoy a whole new set of mechanical challenges as you build your own Create-powered contraptions in
 an expansive Vanilla+ world.  You'll find more realistic terrain courtesy of Ecologics, William
 Wyther's Overhauled Overworld, Valhelsia Structures, and Nullscape.  Once you find a place to settle
@@ -29,3 +27,8 @@ Blocky Go Round has a lot of mods, and many of those have been altered to work b
 There have been more than a few little tweaks to both make things harder, easier, and just more
 integrated.  This wiki will describe what you need to know to navigate the new terrain.  Use the
 sidebar on the right to browse through all the topics available.
+
+### External Wikis
+
+This wiki focuses only on those things which aren't already documented elsewhere.  For details on
+individual mods in this pack, you'll find these wikis helpful:

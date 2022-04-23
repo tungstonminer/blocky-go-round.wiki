@@ -13,7 +13,6 @@ server.
 * [Create: Crafts & Additions](https://www.curseforge.com/minecraft/mc-mods/createaddition)—adds electrical power to your Create world
 * [Create: Steam Powered](https://www.curseforge.com/minecraft/mc-mods/steam-powered-create)—adds much larger and more powerful sources of rotational energy for Create
 * [Framed Compacting Drawers](https://www.curseforge.com/minecraft/mc-mods/framed-compacting-drawers)—allows you to decorate your compacting drawers as you like
-* [Little Logistics](https://www.curseforge.com/minecraft/mc-mods/little-logistics)—adds programmable boats and trains
 * [Storage Drawers](https://www.curseforge.com/minecraft/mc-mods/storage-drawers)—adds convenient cubbies in which to store things
 * [The Weirding Gadget](https://www.curseforge.com/minecraft/mc-mods/the-weirding-gadget)—adds a server-friendly chunk loader
 * [TinyGates](https://www.curseforge.com/minecraft/mc-mods/tiny-gates)—adds 1/8th scale redstone gates
@@ -21,7 +20,7 @@ server.
 * [Trash Cans](https://www.curseforge.com/minecraft/mc-mods/trash-cans)—adds various kinds of trash cans
 * [Visual Workbench](https://www.curseforge.com/minecraft/mc-mods/visual-workbench)—adds a crafting table which keeps its inventory
 
-### World Geneeration
+### World Generation
 
 * [Ecologics](https://www.curseforge.com/minecraft/mc-mods/ecologics)—adds interesting mobs and plants to various vanilla biomes
 * [Nullscape](https://www.curseforge.com/minecraft/mc-mods/nullscape-end-reborn)—a complete overhaul of The End
@@ -48,6 +47,7 @@ server.
 * [GraveStone Mod](https://www.curseforge.com/minecraft/mc-mods/gravestone-mod)—you dropped items get stored in a grave upon death
 * [JourneyMap](https://www.curseforge.com/minecraft/mc-mods/journeymap)—small and large scale maps of everywhere you've been
 * [JourneyMap Integration](https://www.curseforge.com/minecraft/mc-mods/journeymap-integration)—integrate JourneyMap and Waystones
+* [Little Logistics](https://www.curseforge.com/minecraft/mc-mods/little-logistics)—adds programmable boats and trains
 * [Waystones](https://www.curseforge.com/minecraft/mc-mods/waystones)—adds teleportation stones and potions
 
 ### Agriculture & Food
