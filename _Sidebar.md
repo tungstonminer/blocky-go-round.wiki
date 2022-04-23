@@ -4,6 +4,7 @@
 
 * [Starting Out](Starting-Out)
 
+
 * [Food](Agriculture)
 * [Geography](Geography)
 * [Navigation](Navigation)
@@ -19,6 +20,7 @@
 ### External Wikis
 
 * [Create](https://create.fandom.com/wiki/Create_Mod_Wiki)
+
 
 * [Cooking for Blockheads](https://blay09.net/mods/cookingforblockheads/)
 * [Realistic Horse Genetics](https://github.com/sekelsta/horse-colors/wiki)
