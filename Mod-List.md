@@ -130,6 +130,7 @@ server.
 * [CreateTweaker](https://www.curseforge.com/minecraft/mc-mods/createtweaker)—enabled CraftTweaker for Create machines
 * [Default Options](https://www.curseforge.com/minecraft/mc-mods/default-options)—include default options with a modpack
 * [JEITweaker](https://www.curseforge.com/minecraft/mc-mods/jeitweaker)—allow JEI to be modified by CraftTweaker
+* [WikiZoomer](https://www.curseforge.com/minecraft/mc-mods/wiki-zoomer)—adds special blocks to make getting a nice picture of an item easier
 
 ### Libraries
 
