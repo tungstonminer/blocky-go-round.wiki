@@ -25,6 +25,8 @@
 []()
 
 * [Cooking for Blockheads](https://blay09.net/mods/cookingforblockheads/)
+* [Gravestone](https://modrepo.de/minecraft/gravestone/overview)
+* [Little Logistics](https://littlelogistics.murad.dev/)
 * [Realistic Horse Genetics](https://github.com/sekelsta/horse-colors/wiki)
 * [Nether Portal Fix](https://blay09.net/mods/netherportalfix/)
 * [Supplementaries](https://github.com/MehVahdJukaar/Supplementaries/wiki)
