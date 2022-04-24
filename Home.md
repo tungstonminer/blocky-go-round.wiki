@@ -31,4 +31,4 @@ sidebar on the right to browse through all the topics available.
 ### External Wikis
 
 This wiki focuses only on those things which aren't already documented elsewhere.  For details on
-individual mods in this pack, you'll find these wikis helpful:
+individual mods in this pack, you'll find helpful wikis listed in the sidebar.
