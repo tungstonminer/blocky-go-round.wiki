@@ -28,4 +28,5 @@
 * [Realistic Horse Genetics](https://github.com/sekelsta/horse-colors/wiki)
 * [Nether Portal Fix](https://blay09.net/mods/netherportalfix/)
 * [Supplementaries](https://github.com/MehVahdJukaar/Supplementaries/wiki)
+* [Tiny Redstone](https://github.com/dannydjdk/Tiny-Redstone/wiki)
 * [Waystones](https://blay09.net/mods/waystones/)
