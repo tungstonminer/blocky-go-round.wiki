@@ -29,4 +29,5 @@
 * [Nether Portal Fix](https://blay09.net/mods/netherportalfix/)
 * [Supplementaries](https://github.com/MehVahdJukaar/Supplementaries/wiki)
 * [Tiny Redstone](https://github.com/dannydjdk/Tiny-Redstone/wiki)
+* [Tetra](https://github.com/mickelus/tetra/wiki/)
 * [Waystones](https://blay09.net/mods/waystones/)
