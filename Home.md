@@ -4,13 +4,15 @@ Wyther's Overhauled Overworld, Valhelsia Structures, and Nullscape.  Once you fi
 down, you'll find a huge array of excellent options from Macaw's various mods, Supplementaries,
 Storage Drawers, and Chisels & Bits (just as a start).
 
-As you strike out to find raw materials, you'll want to gear up with the help of Tetra, Sleeping
-Bags, Backpacked, Copper Armor & Tools, and Potion Bundles.  On your journeys, use your own viking
-longboat courtesy of Better Boats, or create your own superior breed of horses via Horse Genetics.
-Don't worry about things back home as Weirding Gadget will ensure your chunks remain loaded, and
-Claim Chunk will keep your home safe from other players.  Track you progress with JourneyMap, and
-use the Waystones you discover in villages to help you move around in a hurry.  With any luck, you
-may even discover the mysterious underground city of Stoneholm.
+You'll quickly find that you need to hit to road to find the resources you need since ores, metals,
+minerals, and other important resources only appear in certain parts of the world.  As strike out to
+find raw materials, you'll want to gear up with the help of Tetra, Sleeping Bags, Backpacked, Copper
+Armor & Tools, and Potion Bundles.  On your journeys, use your own viking longboat courtesy of
+Better Boats, or create your own superior breed of horses via Horse Genetics.  Don't worry about
+things back home as Weirding Gadget will ensure your chunks remain loaded, and Claim Chunk will keep
+your home safe from other players.  Track you progress with JourneyMap, and use the Waystones you
+discover in villages to help you move around in a hurry.  With any luck, you may even discover the
+mysterious underground city of Stoneholm.
 
 With your materials in hand, you'll finally be ready to build your factory with Create and its many
 companions: Create Alloyed, Create Cafe, Create Crafts & Additions, Create Steam Powered, and Create
@@ -25,8 +27,9 @@ your wares with your fellow players.
 
 Blocky Go Round has a lot of mods, and many of those have been altered to work better together.
 There have been more than a few little tweaks to both make things harder, easier, and just more
-integrated.  This wiki will describe what you need to know to navigate the new terrain.  Use the
-sidebar on the right to browse through all the topics available.
+integrated.  This wiki and the in-game guidance provided by Just Enough Items (JEI) will describe
+what you need to know to navigate the new terrain.  Use the sidebar on the right to browse through
+all the topics available.
 
 ### External Wikis
 
