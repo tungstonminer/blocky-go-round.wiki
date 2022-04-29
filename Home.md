@@ -5,7 +5,8 @@ down, you'll find a huge array of excellent options from Macaw's various mods, S
 Storage Drawers, and Chisels & Bits (just as a start).
 
 You'll quickly find that you need to hit to road to find the resources you need since ores, metals,
-minerals, and other important resources only appear in certain parts of the world.  As strike out to
+minerals, and other important resources only appear in certain parts of the world courtesy of
+Geolosys.  As you strike out to
 find raw materials, you'll want to gear up with the help of Tetra, Sleeping Bags, Backpacked, Copper
 Armor & Tools, and Potion Bundles.  On your journeys, use your own viking longboat courtesy of
 Better Boats, or create your own superior breed of horses via Horse Genetics.  Don't worry about
