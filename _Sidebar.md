@@ -14,6 +14,7 @@
 
 * [Agriculture](Agriculture)
 * [Geography](Geography)
+* [Resources](Resources)
 * [Trading](Trading)
 * [Transportation](Transportation)
 * [UI Tweaks](UI-Tweaks)
